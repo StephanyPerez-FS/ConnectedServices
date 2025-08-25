@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "ConnectedServicesApp",
+    "slug": "ConnectedServicesApp",
+    "scheme": "connectedservices",
+    "web": { "bundler": "metro" },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermissionText": "We use the camera to take photos and scan QR codes."
+        }
+      ],
+      "expo-barcode-scanner",
+      "expo-location"
+    ],
+    "ios": {
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera is used to capture photos and scan QR codes.",
+        "NSLocationWhenInUseUsageDescription": "We use your location to show local weather and maps."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "experiments": { "typedRoutes": true }
+  }
+}

@@ -1,0 +1,38 @@
+[debug] [2025-08-25T01:27:18.999Z] ----------------------------------------------------------------------
+[debug] [2025-08-25T01:27:19.000Z] Command:       /opt/homebrew/Cellar/node@20/20.19.4/bin/node /Users/stephanypb/Library/Caches/pnpm/dlx/f94ebc1bc42d874115021ac63f0c26f2067f4b5947d6dd8c53cd14e1fdcf5aa7/198deb3854a-18048/node_modules/.pnpm/firebase-tools@14.14.0_@types+node@24.3.0_encoding@0.1.13/node_modules/firebase-tools/lib/bin/firebase.js init
+[debug] [2025-08-25T01:27:19.000Z] CLI Version:   14.14.0
+[debug] [2025-08-25T01:27:19.000Z] Platform:      darwin
+[debug] [2025-08-25T01:27:19.001Z] Node Version:  v20.19.4
+[debug] [2025-08-25T01:27:19.001Z] Time:          Sun Aug 24 2025 21:27:19 GMT-0400 (Eastern Daylight Time)
+[debug] [2025-08-25T01:27:19.001Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-25T01:27:19.078Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-25T01:27:19.078Z] > authorizing via signed-in user (stephanypb.02@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/stephanypb/Desktop/ConnectedServicesApp
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[debug] [2025-08-25T01:28:57.782Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (/Users/stephanypb/Library/Caches/pnpm/dlx/f94ebc1bc42d874115021ac63f0c26f2067f4b5947d6dd8c53cd14e1fdcf5aa7/198deb3854a-18048/node_modules/.pnpm/@inquirer+core@10.2.0_@types+node@24.3.0/node_modules/@inquirer/core/dist/commonjs/lib/create-prompt.js:101:37)
+    at Interface.emit (node:events:524:28)
+    at Interface.emit (node:domain:489:12)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1125:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:264:20)
+    at ReadStream.emit (node:events:536:35)
+    at ReadStream.emit (node:domain:489:12)
+    at emitKeys (node:internal/readline/utils:371:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+[error] 
+[error] Error: An unexpected error has occurred.
